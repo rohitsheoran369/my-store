@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-50: #FFFDF7;
+  --color-cream-100: #FFF9ED;
+  --color-cream-200: #FFF3DB;
+  --color-cream-300: #FFE8C2;
+  --color-cream-400: #F5D5A0;
+  --color-cream-500: #E8C07A;
+  --color-beige-50: #FAF7F2;
+  --color-beige-100: #F5EFE6;
+  --color-beige-200: #EDE4D6;
+  --color-beige-300: #D4C4B0;
+  --color-beige-400: #B8A48E;
+  --color-brown-100: #E8DDD3;
+  --color-brown-200: #C4A882;
+  --color-brown-300: #A68B6B;
+  --color-brown-400: #8B7355;
+  --color-brown-500: #6B5B4E;
+  --color-brown-600: #4A3F35;
+  --color-brown-700: #2D2418;
+  --color-gold-400: #D4A853;
+  --color-gold-500: #C49B3F;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-50);
+    color: var(--color-brown-700);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-cream-300);
+    color: var(--color-brown-700);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-beige-100);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-beige-300);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-brown-300);
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 253, 247, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .glass-dark {
+    background: rgba(45, 36, 24, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #8B7355 0%, #C4A882 50%, #D4A853 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 20px rgba(107, 91, 78, 0.08);
+  }
+
+  .shadow-medium {
+    box-shadow: 0 8px 30px rgba(107, 91, 78, 0.12);
+  }
+
+  .shadow-hover {
+    box-shadow: 0 12px 40px rgba(107, 91, 78, 0.16);
+  }
+}
